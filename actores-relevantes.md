@@ -1,1 +1,1 @@
-el grupo de especialista esta conformado por el medico 
+el grupo en cual se busca ayudar pertenece al área de imagenología de un hospital publico, esta conformado por el medico imagenológico, los tecnológicos médicos, la matrona y las enfermeras , ayudándolos con el manejo de las horas de atención de los pacientes y para ver las disponibilidad dentro del reciento, todo esto mediante un software.
