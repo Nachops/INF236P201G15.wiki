@@ -4,3 +4,4 @@ _Página de inicio de la Wiki_
 * [Actores relevantes](actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto.)
 * [Modelo de Dominio](Modelo-de-Dominio)
+* [Historia de usuario](https://github.com/Nachops/INF236P201G15/issues)
