@@ -1,4 +1,4 @@
-pagina de inicio de la wiki
+_Página de inicio de la Wiki_
 
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores relevantes](actores-relevantes)
