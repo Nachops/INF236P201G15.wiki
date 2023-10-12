@@ -11,7 +11,10 @@ el escenario en este caso es que una recepcioncitas decide agregar un horario pr
 
 El siguiente diagrama de secuancia, muestra el caso donde el personal desea realizar un cambio en el horario, siendo el caso del imagenólogo el mas importante, ya que este obtiene una tabla con los datos del paciente, como tambien quien pudo haber realizado los cambios. Por otro lado tenemos el caso en el que cualquier otro personal puede saber quien realizo el cambio de hora.
 
-![DiagramaV3 drawio](https://github.com/Nachops/INF236P201G15/assets/144194768/1e2638cc-5f4e-4e00-9f2e-ce461fab740d)
+![DiagramaV4 drawio](https://github.com/Nachops/INF236P201G15/assets/144194768/e0d3dc74-d44f-4764-ad6e-b1ce71b8f98c)
+
+
+
 
 
 
