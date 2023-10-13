@@ -6,3 +6,4 @@ _Página de inicio de la Wiki_
 * [Modelo de Dominio](Modelo-de-Dominio)
 * [Historia de usuario](https://github.com/Nachops/INF236P201G15/issues)
 * [Diagrama de secuencia](https://github.com/Nachops/INF236P201G15/wiki/Diagramas-de-secuencia)
+* [Evidencias del proyecto](https://github.com/Nachops/INF236P201G15/wiki/evidencias)
