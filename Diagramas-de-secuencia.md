@@ -6,13 +6,13 @@ El siguiente diagrama muestra cuando el médico de turno quiere ver el historial
 
 2) Cambio de horario.
 
-El siguiente diagrama de secuencia, se muestra el caso donde el personal desea realizar un cambio en el horario, siendo uno de ellos el especialista en imagenología, ya que este debe obtener una tabla con los datos del paciente, además de quien pudo haber realizado algún cambio. Por otro lado tenemos el caso en el que cualquier otro personal puede saber quien realizó el cambio de horario, pero sin tanto detalle.
+En el siguiente diagrama de secuencia se muestra el caso donde el personal desea realizar una modificación en el horario. Posteriormente, el mismo personal puede revisar el historial de cambios junto con los nombres de los responsables de dicha alteración y en el caso de que sea el médico imagenólogo, adicionalmente va a obtener tabla con los datos del paciente.
 
 ![DiagramaV4 drawio](https://github.com/Nachops/INF236P201G15/assets/144194768/e0d3dc74-d44f-4764-ad6e-b1ce71b8f98c)
 
 3) Registro hora de atención.
 
-El escenario en este caso es cuando una recepcioncita, decide agregar un horario, donde primero debe elegir el tipo de examen que el paciente necesita. Con lo anterior debemos obtener todos los horarios disponibles para el examen en particular, con esto el usuario podra elegir un horario para completar la reserva y poder rellenar con esto los registros en una tabla.
+El siguiente modelo ilustra cuando una recepcioncita debe agregar un horario, en donde primero se debe elegir el tipo de examen que el paciente necesita; luego debemos obtener todos los horarios disponibles para el examen en particular; finalmente se selecciona la opción que escoja el usuario para completar la reserva y poder rellenar los registros en una tabla.
  
 ![diagrama de secuencia](https://github.com/Nachops/INF236P201G15/assets/144069721/33cb3502-fc83-4d4b-ab90-293c313be3b1)
 
