@@ -2,10 +2,10 @@ En este caso, probaremos como alguien del personal que tiene el cargo de médico
 
 También en la parte de arriba de la tabla se encuentra una barra de búsqueda que recibe como input el nombre del paciente y mediante el botón llamar, se le envía una notificación a la recepcionista para avisarle que debe lo debe hacer pasar.
 
-vista de la pagina:
+Vista de la página:
 ![image](https://github.com/Nachops/INF236P201G15/assets/144069721/24b4b332-2c6e-419a-a825-f894d5f1abb0)
 
-código utilizado para la el prototipo:
+Código utilizado para el prototipo:
 
 ```javascript
 import './App.css';
