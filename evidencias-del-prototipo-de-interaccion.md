@@ -7,7 +7,7 @@ vista de la pagina:
 
 código utilizado para la el prototipo:
 
-```
+```javascript
 import './App.css';
 import "bootstrap/dist/css/bootstrap.min.css";
 import react, {useState} from 'react';
