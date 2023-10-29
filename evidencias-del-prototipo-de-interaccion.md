@@ -2,4 +2,4 @@ En este caso usaremos a un persona del personal que tiene el cargo de doctor de 
 
 También en la parte de arriba de la tabla se encuentra un input que recibe el nombre del paciente el cual debe ser llamado para que pase a la sala correspondiente para que el doctor pueda atenderlo y realizarle el examen correspondiente. el mensaje debería ser recibido por la recepcionista para que ella le avise al paciente.
 
-![image](https://github.com/Nachops/INF236P201G15/assets/144069721/4b7cc16d-9446-43e9-b730-97dbfbf96835)
+![image](https://github.com/Nachops/INF236P201G15/assets/144069721/adf9564e-bb8d-4495-96a4-c6624abd8145)
