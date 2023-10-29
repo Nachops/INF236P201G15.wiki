@@ -62,3 +62,9 @@ function App() {
 
 export default App;
 '
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
