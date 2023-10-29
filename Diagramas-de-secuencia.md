@@ -1,6 +1,6 @@
 1) Historial médico
 
-El siguiente diagrama muestra cuando el médico de turno quiere ver el historial del paciente. En caso de que el personal sea parte del equipo de imagenología, este va a poder pedir la ficha médica del paciente para buscar aspectos que podrían ser relevantes en el examen (cualidades inhabilitantes como implantes metálicos para una resonancia). En el caso de ser necesario, se toman las precauciones necesarias y se lleva a cabo el examen.
+El siguiente diagrama muestra cuando el médico de turno quiere ver el historial del paciente. En caso de que el personal sea parte del equipo de imagenología, este va a poder pedir la ficha médica del paciente para buscar aspectos que podrían ser relevantes en el examen (como implantes metálicos para una resonancia). En el caso de ser necesario, se toman las precauciones necesarias y se lleva a cabo el examen.
 
 ![diagramaSec](https://github.com/Nachops/INF236P201G15/assets/141605927/d7441c37-979e-4a09-bb3f-9a3fda205f49)
 
