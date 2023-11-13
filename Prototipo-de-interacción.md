@@ -64,7 +64,7 @@ function App() {
 export default App;
 ```
 
-Para las consultas a la Base de datos, se muestra el siguiente codigo el cual modela los metodos para obtener la data de la tabla.
+Para la consulta mostrada en la imagen tabla de datos, tenemos el siguiente codigo que muestra la consulta a la base de datos.
 
 ```javascript
 
