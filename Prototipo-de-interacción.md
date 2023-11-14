@@ -76,9 +76,9 @@ const ObtenerDatos = async () => {
 
         // No necesitas usar toArray si el resultado ya es un array
         const estructura = resultado.map(item => ({
-            Rut: arreglo.especialidad,
-            Examen: arreglo.tipo_examen,
-            Hora: arreglo.hora
+            Rut: item.especialidad,
+            Examen: item.tipo_examen,
+            Hora: item.hora
         }));
 
         estructura.forEach(item => {
