@@ -74,7 +74,7 @@ const ObtenerDatos = async () => {
             especialidad:"Imagenologia"
         });
 
-        // No necesitas usar toArray si el resultado ya es un array
+      
         const estructura = resultado.map(item => ({
             Rut: item.especialidad,
             Examen: item.tipo_examen,
