@@ -70,7 +70,7 @@ Para la consulta mostrada en la imagen tabla de datos, tenemos el siguiente codi
 
 const ObtenerDatos = async () => {
     try {
-        const resultado = await fichas.find({
+        const resultado = await horarios.find({
             especialidad:"Imagenologia"
         });
 
