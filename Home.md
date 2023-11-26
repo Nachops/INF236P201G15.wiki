@@ -8,4 +8,4 @@ _Página de inicio de la Wiki_
 * [Diagrama de secuencia](https://github.com/Nachops/INF236P201G15/wiki/Diagramas-de-secuencia)
 * [Evidencias del proyecto](https://github.com/Nachops/INF236P201G15/wiki/evidencias)
 * [Evidencias del prototipo de interaccion](https://github.com/Nachops/INF236P201G15/wiki/Prototipo-de-interacci%C3%B3n)
-* [Resultads proyecto](https://github.com/Nachops/INF236P201G15/wiki/Resultado-proyecto)
+* [Resultado proyecto](https://github.com/Nachops/INF236P201G15/wiki/Resultado-proyecto)
