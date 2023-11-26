@@ -1,0 +1,4 @@
+Con el resultado del proyecto concluimos que se hizo un trabajo funcional para el caso en el cual nos propusimos a realizar esto debido a que cumple con los requisitos básicos que nos impusimos al realizar de forma coherente la HU escogida , también los fuertes del proyecto fue los planteamos para el desarrollo de este , ya que la idea que teníamos planteada se concretó de buena manera, pero un punto débil fue el hacer el funcionamiento de todas la parte necesarias para que el proyecto funciones , ya que el tiempo que teníamos los integrantes del grupo para poder centrarnos en el desarrollo del proyecto era bastante limitado por la necesidad de tener que hacer más cosas por otros ramos que estábamos cursando los integrantes del grupo en este semestre.
+
+También otro punto que nos complico fue el entendimiento de react y su uso para las cosas que nosotros necesitábamos para el proyecto.
+ 
