@@ -1,2 +1,4 @@
 Dado que se hizo un trabajo funcional respecto a lo que propusimos desde un inicio, concluimos que se cumplieron los requisitos básicos de la HU escogida, esto de una manera coherente según las necesidades del usuario. Si bien gran parte del proyecto se pudo concretar, un punto débil fue el poder lograr un funcionamiento de la aplicación según un tiempo esperado, dado que a la hora de tener que unir las todas las partes, hizo falta tener más del mismo, esto nos limitó, ya que tuvimos que recortar ciertos objetivos, como por ejemplo, tener una mayor cantidad de funciones para el usuario.
+
+También otro punto que falto ver hubiera sido ver si el usuario esta o no registrado en el sistema y poder ver si a la hora de hacer la hora de atención poder crear una ficha de paciente para futuros exámenes que la personas necesite realizarse. 
  
