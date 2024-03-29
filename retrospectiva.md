@@ -1,1 +1,3 @@
-haber
+En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de este cambiaron ,siendo solo uno de los 3 integrantes originales que siguen con el desarrollo de este ,el nuevo grupo estará conformado por Cristobal Guerrero, Lilly Guevara, Alejandro Rojo y Camila Rosales , en cual decidimos seguir con el proyecto de ayudar a los funcionarios del hospital.
+
+Actualmente el proyecto ya paso la fase 1 del proyecto según el SEMAT, ya que se logro reconocer los usuarios que va dirigido el software que estamos construyendo que seria los funcionarios del sector de imagenología de un hospital y también se pudo ver clara la oportunidad de trabajo , el cual era ayudar a los funcionarios del sector de imagenología con el tema de las horas de atención y poder ayudarlo con ese problema
