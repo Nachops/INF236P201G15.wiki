@@ -125,9 +125,16 @@ Este riesgo se relaciona específicamente con la posibilidad de que los requisit
 
 Estado del Riesgo: Activo y no mitigado.
 
-2) Descripcion de riesgo: Incoherencias en las horas de atencion de los pacientes del hospital ,al haber horas fuera de los rangos asignados
-Objetivo Afectado: Entrega de informacion fiable para el usuario
-Impacto: Medio
-Probabilidad de ocurrencia: Medio
+2) Caso 2:
+
+Descripción de riesgo: Incoherencias en las horas de atención de los pacientes del hospital ,al haber horas fuera de los rangos asignados.
+
+Objetivo Afectado: Entrega de información fiable para el usuario.
+
+Impacto: Medio.
+
+Probabilidad de ocurrencia: Medio.
+
 Medidas de mitigación: Implementar en el código del software una función que no permita ingresar horas de atención fuera de los horarios asignados por el personal, así asegurando que solo hayan horas que son coherentes dentro de la base de datos y no gerente conflictos por las horas de atención de los pacientes.
+
 estado de riego: Activo y no mitigado.
