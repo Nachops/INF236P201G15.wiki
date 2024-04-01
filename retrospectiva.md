@@ -23,7 +23,9 @@ Alphas:
 		desarrollando el proyecto y que cosas hay que mejorar o cambiar cosas
 
 3) Oportunidad:
+
 	Estado Actual: En Progreso.
+
 	Justificación:
 		Se ha evaluado inicialmente la oportunidad de mejorar el proceso de gestión de citas de 
 		exámenes de imagenología en el hospital público de Santiago. Sin embargo, se requiere una 
