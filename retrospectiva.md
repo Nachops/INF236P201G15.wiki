@@ -73,3 +73,50 @@ Alphas:
 		Los integrantes del equipo han identificado sus falencias personales en la utilización de programas necesarios para la realización del proyecto, 
 		por lo que se encuentran capacitándose para poder hacer un buen uso del tiempo y sacarle más provecho a las herramientas disponibles. Además la mayoría 
 		de los integrantes deben ponerse al corriente del proyecto, ya que no estaban familiarizados con este.
+
+
+---ALPHAS IMPORTANTES---
+
+
+1)Requisitos
+
+El Alpha de Requisitos se destaca como uno de los más importantes y juega un papel fundamental en el futuro del proyecto. ya que Su correcta identificación, 
+captura y gestión son críticas para asegurar que el proyecto cumpla con las expectativas de los stakeholders y entregue los resultados deseados dentro de los 
+límites de tiempo y presupuesto establecidos.
+
+Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
+	- Sesiones de Captura de Requisitos: esta medida es clave, ya que organizar reuniones con los stakeholders es clave para capturar y validar requisitos adicionales.
+
+	- Análisis de Impacto: Realizar un análisis de impacto de los requisitos identificados en relación con el cronograma, el presupuesto y los recursos disponibles. Esto ayudará a priorizar y gestionar los requisitos de manera efectiva.
+
+	- Revisiones Periódicas: Establecer revisiones periódicas de requisitos para garantizar que estén actualizados y alineados con las necesidades del negocio y las expectativas de los stakeholders.
+
+
+2)Equipo
+
+Uno de los Alpha a los cuales le vamos a dar mayor importancia actualmente va a ser el equipo , ya que al haber nuevo integrantes en el equipo de trabajo , 
+se debe hacer una capacitación de las herramientas que se van a utilizar en el desarrollo del proyecto , también se les debe explicar el contexto en 
+el cual se desarrolla el proyecto y cuales son los objetivos que se tiene como equipo, para poder asignar los roles a cada unos de los integrantes.
+
+Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
+	- Desarrollo de Habilidades: Identificar las brechas de  conocimiento acerca del proyecto dentro del equipo y proporcionar capacitación y desarrollo para cerrar esas brechas.
+	- Comunicación Efectiva: Establecer canales de comunicación claros y abiertos dentro del equipo para facilitar la colaboración, compartir conocimientos y resolver conflictos de manera constructiva.
+
+
+
+Riesgos Identificados:
+
+
+1)Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
+	Objetivo Afectado: Despliegue de la aplicacion  en Producción.
+	Impacto: Medio.
+	Probabilidad de Ocurrencia: Alta.
+	Medidas de Mitigación:Implementar un proceso para gestionar los cambios en los requisitos, 
+	asegurándose de evaluar cómo afectarán estos cambios al proyecto antes de aceptarlos. También es importante 
+	comunicar de manera clara y comprensible al cliente las consecuencias de cualquier cambio en los requisitos 
+	para evitar malentendidos.
+
+	Este riesgo se relaciona específicamente con la posibilidad de que los requisitos del cliente para el sistema de gestión 
+	de citas de exámenes puedan cambiar durante el desarrollo del proyecto.
+
+	Estado del Riesgo: Activo y no mitigado
