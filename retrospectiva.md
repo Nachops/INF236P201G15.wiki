@@ -4,6 +4,7 @@ Alphas:
 1) Requisitos:
 
 	Estado actual: En progreso
+
 	b) Justificación: 
 		Hemos identificado gran parte de los requerimientos, y finalizado 
 		los más importantes y urgentes, sin embargo, aún está abierta la posibilidad de recibir nuevos 
