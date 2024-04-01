@@ -86,11 +86,11 @@ límites de tiempo y presupuesto establecidos.
 
 Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 
-Sesiones de Captura de Requisitos: esta medida es clave, ya que organizar reuniones con los stakeholders es clave para capturar y validar requisitos adicionales.
+-Sesiones de Captura de Requisitos: esta medida es clave, ya que organizar reuniones con los stakeholders es clave para capturar y validar requisitos adicionales.
 
-	- Análisis de Impacto: Realizar un análisis de impacto de los requisitos identificados en relación con el cronograma, el presupuesto y los recursos disponibles. Esto ayudará a priorizar y gestionar los requisitos de manera efectiva.
+-Análisis de Impacto: Realizar un análisis de impacto de los requisitos identificados en relación con el cronograma, el presupuesto y los recursos disponibles. Esto ayudará a priorizar y gestionar los requisitos de manera efectiva.
 
-	- Revisiones Periódicas: Establecer revisiones periódicas de requisitos para garantizar que estén actualizados y alineados con las necesidades del negocio y las expectativas de los stakeholders.
+-Revisiones Periódicas: Establecer revisiones periódicas de requisitos para garantizar que estén actualizados y alineados con las necesidades del negocio y las expectativas de los stakeholders.
 
 
 2)Equipo
