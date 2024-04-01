@@ -1,11 +1,9 @@
 En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de este cambiaron ,siendo solo uno de los 3 integrantes originales que siguen con el desarrollo de este ,el nuevo grupo estará conformado por Cristobal Guerrero, Lilly Guevara, Alejandro Rojo y Camila Rosales , en cual decidimos seguir con el proyecto de ayudar a los funcionarios del hospital.
 
 Alphas:
-1) Requisitos
-
-Estado actual: Aceptable.
-
-	Justificación: 
+1) Requisitos:
+	a) Estado actual: En progreso
+	b) Justificación: 
 		Hemos identificado gran parte de los requerimientos, y finalizado 
 		los más importantes y urgentes, sin embargo, aún está abierta la posibilidad de recibir nuevos 
 		requisitos de acuerdo a las necesidades que puedan surgir en la recopilación de registro de horas, por ejemplo 
