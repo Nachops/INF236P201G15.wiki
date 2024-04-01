@@ -2,7 +2,7 @@ En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de e
 
 Alphas:
 1) Requisitos:
-a) Estado actual: En progreso
+a) Estado actual: En progreso.
 b) Justificación: Hemos identificado gran parte de los requerimientos, y finalizado los más importantes y urgentes, sin embargo, aún está abierta la posibilidad de recibir nuevos requisitos de acuerdo a las necesidades que puedan surgir en la recopilación de registro de horas, por ejemplo  en caso de que se quiera cambiar algo en la estructura que se tiene actualmente para seguir el proceso.
 
 
