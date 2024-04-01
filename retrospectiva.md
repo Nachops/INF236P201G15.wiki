@@ -108,16 +108,17 @@ Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 
 
 Riesgos Identificados:
+1)caso 1:
 
+Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
 
-1) Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
 	Objetivo Afectado: Despliegue de la aplicación en Producción.
+
 	Impacto: Medio.
+
 	Probabilidad de Ocurrencia: Alta.
-	Medidas de Mitigación: Implementar un proceso para gestionar los cambios en los requisitos, 
-	asegurándose de evaluar cómo afectarán estos cambios al proyecto antes de aceptarlos. También es importante 
-	comunicar de manera clara y comprensible al cliente las consecuencias de cualquier cambio en los requisitos 
-	para evitar malentendidos.
+
+	Medidas de Mitigación: Implementar un proceso para gestionar los cambios en los requisitos, asegurándose de evaluar cómo afectarán estos cambios al proyecto antes de aceptarlos. También es importante comunicar de manera clara y comprensible al cliente las consecuencias de cualquier cambio en los requisitos para evitar malentendidos.
 
 Este riesgo se relaciona específicamente con la posibilidad de que los requisitos del cliente para el sistema de gestión 
 	de citas de exámenes puedan cambiar durante el desarrollo del proyecto.
