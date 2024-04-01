@@ -10,7 +10,9 @@ b) Justificación: Hemos identificado gran parte de los requerimientos, y finali
 
 
 2) stakeholder
+
 	Estado actual: Aceptable
+
 	justificación: 
 		las personas que usaran este proyecto fueron identificas como los funcionarios 
 		del sector de imagenología del hospital. También se pudo hablar con los usuarios 
