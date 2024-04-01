@@ -108,7 +108,8 @@ Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 
 
 Riesgos Identificados:
-1)caso 1:
+
+1) caso 1:
 
 Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
 
