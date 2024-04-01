@@ -110,7 +110,7 @@ Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 Riesgos Identificados:
 
 
-1)Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
+1) Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
 	Objetivo Afectado: Despliegue de la aplicación en Producción.
 	Impacto: Medio.
 	Probabilidad de Ocurrencia: Alta.
@@ -122,4 +122,11 @@ Riesgos Identificados:
 Este riesgo se relaciona específicamente con la posibilidad de que los requisitos del cliente para el sistema de gestión 
 	de citas de exámenes puedan cambiar durante el desarrollo del proyecto.
 
-Estado del Riesgo: Activo y no mitigado
+Estado del Riesgo: Activo y no mitigado.
+
+2) Descripcion de riesgo: Incoherencias en las horas de atencion de los pacientes del hospital ,al haber horas fuera de los rangos asignados
+Objetivo Afectado: Entrega de informacion fiable para el usuario
+Impacto: Medio
+Probabilidad de ocurrencia: Medio
+Medidas de mitigación: Implementar en el código del software una función que no permita ingresar horas de atención fuera de los horarios asignados por el personal, así asegurando que solo hayan horas que son coherentes dentro de la base de datos y no gerente conflictos por las horas de atención de los pacientes.
+estado de riego: Activo y no mitigado.
