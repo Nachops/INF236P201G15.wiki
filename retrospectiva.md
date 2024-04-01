@@ -131,10 +131,24 @@ Descripción de riesgo: Incoherencias en las horas de atención de los pacientes
 
 Objetivo Afectado: Entrega de información fiable para el usuario.
 
-Impacto: Medio.
+Impacto: Alto.
 
 Probabilidad de ocurrencia: Medio.
 
 Medidas de mitigación: Implementar en el código del software una función que no permita ingresar horas de atención fuera de los horarios asignados por el personal, así asegurando que solo hayan horas que son coherentes dentro de la base de datos y no gerente conflictos por las horas de atención de los pacientes.
 
 estado de riego: Activo y no mitigado.
+
+3) Caso 3:
+
+Descripción del Riesgo: Falta de entrenamiento adecuado del personal en el uso del nuevo sistema.
+
+Objetivo Afectado: Adopción del sistema por parte del personal administrativo y médico.
+
+Impacto: Alto.
+
+Probabilidad de Ocurrencia: Media.
+
+Medidas de Mitigación: Implementar un plan de capacitación exhaustivo que incluya sesiones presenciales y/o virtuales, manuales de usuario detallados y acceso a soporte técnico continuo. Además, es crucial identificar a los usuarios clave y garantizar que reciban una formación más intensiva para actuar como multiplicadores de conocimiento dentro del equipo.
+
+Estado del Riesgo: Activo y no mitigado.
