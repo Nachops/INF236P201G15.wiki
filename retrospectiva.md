@@ -2,6 +2,7 @@ En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de e
 
 Alphas:
 1) Requisitos:
+
 	Estado actual: En progreso
 	b) Justificación: 
 		Hemos identificado gran parte de los requerimientos, y finalizado 
