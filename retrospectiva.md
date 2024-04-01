@@ -60,8 +60,7 @@ Alphas:
 	Justificación:
 		Actualmente, nos encontramos en una fase de definición y establecimiento de un flujo de trabajo y un marco metodológico adecuado 
 		para el proyecto. Se están considerando diversas opciones de software de gestión de proyectos que complementen nuestras necesidades 
-		específicas y faciliten una comunicación más eficiente dentro del equipo. Además, estamos en conversaciones para determinar la regularidad  
-		de las reuniones, ya sea diarias, bisemanales o semanales, con el objetivo de mantener una sincronización efectiva  entre todos los miembros del equipo. 
+		específicas y faciliten una comunicación más eficiente dentro del equipo. Además, estamos en conversaciones para determinar la regularidad de las reuniones, ya sea diarias, bisemanales o semanales, con el objetivo de mantener una sincronización efectiva  entre todos los miembros del equipo. 
 		Este enfoque nos permitirá avanzar de manera coordinada y eficiente hacia nuestros objetivos, asegurando una colaboración efectiva y un progreso constante en el proyecto.
 
 
