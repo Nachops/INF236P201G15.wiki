@@ -51,7 +51,7 @@ b) Justificación: Hemos identificado gran parte de los requerimientos, y finali
 
 
 
-7)Equipo
+7) Equipo
 	a) Estado actual: En Desarrollo
 	b) Justificación: 
 		Los integrantes del equipo han identificado sus falencias personales en la utilización de programas necesarios para la realización del proyecto, 
