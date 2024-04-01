@@ -66,8 +66,10 @@ Alphas:
 
 
 7) Equipo
-	a) Estado actual: En Desarrollo
-	b) Justificación: 
+
+	Estado actual: En Desarrollo
+
+	Justificación: 
 		Los integrantes del equipo han identificado sus falencias personales en la utilización de programas necesarios para la realización del proyecto, 
 		por lo que se encuentran capacitándose para poder hacer un buen uso del tiempo y sacarle más provecho a las herramientas disponibles. Además la mayoría 
 		de los integrantes deben ponerse al corriente del proyecto, ya que no estaban familiarizados con este.
