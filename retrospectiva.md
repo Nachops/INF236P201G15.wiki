@@ -1,7 +1,7 @@
 En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de este cambiaron ,siendo solo uno de los 3 integrantes originales que siguen con el desarrollo de este ,el nuevo grupo estará conformado por Cristobal Guerrero, Lilly Guevara, Alejandro Rojo y Camila Rosales , en cual decidimos seguir con el proyecto de ayudar a los funcionarios del hospital.
 
 Alphas:
-1) Requisitos:
+1) Requisitos
 
 Estado actual: Aceptable.
 
