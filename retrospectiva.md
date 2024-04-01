@@ -99,6 +99,7 @@ se debe hacer una capacitación de las herramientas que se van a utilizar en el 
 el cual se desarrolla el proyecto y cuales son los objetivos que se tiene como equipo, para poder asignar los roles a cada unos de los integrantes.
 
 Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
+
 	- Desarrollo de Habilidades: Identificar las brechas de  conocimiento acerca del proyecto dentro del equipo y proporcionar capacitación y desarrollo para cerrar esas brechas.
 	- Comunicación Efectiva: Establecer canales de comunicación claros y abiertos dentro del equipo para facilitar la colaboración, compartir conocimientos y resolver conflictos de manera constructiva.
 
