@@ -35,14 +35,18 @@ Alphas:
 
 
 4) sistema de software
+
 	estado: en progreso
+
 	justificación: 
 		si bien se ha desarrollado el sistema de software según requisitos definidos e identificados por el 
 		anterior grupo de trabajo aún quedan cosas por refinar, optimizar e implementar,  tal como un login 
 		integrado que permita mantener registro de quien está haciendo uso del software al momento.
 
 5) trabajo
+
 	estado en progreso
+
 	justificación: 
 		estamos aun en etapas tempranas de analizar posibles fallas o falencias del sistema de software para 
 		poder implementar soluciones. Nos encontramos actualmente tanteando el terreno y el estado actual del sistema de software 
@@ -50,7 +54,9 @@ Alphas:
 
 
 6) Forma de Trabajo:
+
 	Estado Actual: Aceptable.
+
 	Justificación:
 		Actualmente, nos encontramos en una fase de definición y establecimiento de un flujo de trabajo y un marco metodológico adecuado 
 		para el proyecto. Se están considerando diversas opciones de software de gestión de proyectos que complementen nuestras necesidades 
