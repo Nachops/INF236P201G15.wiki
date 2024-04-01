@@ -5,7 +5,7 @@ Alphas:
 
 	Estado actual: En progreso
 
-	b) Justificación: 
+	Justificación: 
 		Hemos identificado gran parte de los requerimientos, y finalizado 
 		los más importantes y urgentes, sin embargo, aún está abierta la posibilidad de recibir nuevos 
 		requisitos de acuerdo a las necesidades que puedan surgir en la recopilación de registro de horas, por ejemplo 
